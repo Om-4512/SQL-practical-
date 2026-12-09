@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:005C84,100:00A8E8&height=200&section=header&text=Student%20Tracker%20System&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Relational%20Database%20%26%20SQL%20Analytics%20Engine%20(student_tracker2)&descAlignY=58&descSize=16" width="100%" alt="Header Banner"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:005C84,100:00A8E8&height=200&section=header&text=Student%20Tracker%20System&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Relational%20Database%20%26%20SQL%20Analytics%20Engine%20(student_tracker2)&descAlignY=58&descSize=16](https://camo.githubusercontent.com/6678d3a273dcc268f962e04a33f642e87726d762222ed3d91e635dffb1d7c2e2/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d303a3030354338342c3130303a303041384538266865696768743d3230302673656374696f6e3d68656164657226746578743d53747564656e74253230547261636b657225323053797374656d26666f6e7453697a653d343226666f6e74436f6c6f723d66666666666626666f6e74416c69676e593d333826646573633d52656c6174696f6e616c253230446174616261736525323025323625323053514c253230416e616c7974696373253230456e67696e652532302873747564656e745f747261636b657232292664657363416c69676e593d3538266465736353697a653d3136)" width="100%" alt="Header Banner"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/MySQL-8.0+-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Badge"/>
