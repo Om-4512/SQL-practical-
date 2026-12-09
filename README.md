@@ -1,22 +1,13 @@
-<div align="center">
+# 🎓 Student Tracker Management System (`student_tracker2`)
 
+> **Relational Database & SQL Analytics Engine** — Streamlining academic administration, attendance tracking, and student performance analytics in MySQL.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-8.0+-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Badge"/>
-  <img src="https://img.shields.io/badge/SQL-Relational_Database-00758F?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL Badge"/>
-  <img src="https://img.shields.io/badge/Analytics-Window_Functions_%26_Joins-2EA44F?style=for-the-badge" alt="Analytics Badge"/>
-  <img src="https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge" alt="Status Badge"/>
-</p>
+[![MySQL](https://img.shields.io/badge/MySQL-8.0+-005C84?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![SQL](https://img.shields.io/badge/SQL-Relational_Database-00758F?style=for-the-badge&logo=databricks&logoColor=white)](#database-schema--architecture)
+[![Analytics](https://img.shields.io/badge/Analytics-Window_Functions_%26_Joins-2EA44F?style=for-the-badge)](#complete-query-showcase--visual-outputs)
+[![Status](https://img.shields.io/badge/Status-Production_Ready-success?style=for-the-badge)](#how-to-run-this-project)
 
-<p align="center">
-  <a href="#-project-overview">Overview</a> •
-  <a href="#%EF%B8%8F-database-schema--architecture">Schema</a> •
-  <a href="#-key-sql-features-demonstrated">Features</a> •
-  <a href="#-complete-query-showcase--visual-outputs">Query Outputs (1–30)</a> •
-  <a href="#%EF%B8%8F-how-to-run-this-project">Setup</a>
-</p>
-
-</div>
+**Quick Navigation:** [Overview](#-project-overview) • [Schema & ERD](#%EF%B8%8F-database-schema--architecture) • [Key Features](#-key-sql-features-demonstrated) • [Query Outputs (1–30)](#-complete-query-showcase--visual-outputs) • [How to Run](#%EF%B8%8F-how-to-run-this-project)
 
 ---
 
@@ -692,12 +683,6 @@ GROUP BY student_id;
 
 ---
 
-<div align="center">
-
 ### 👨‍💻 Created by **Om Jani**
 
 *Designed & Developed as a Comprehensive Relational Database & SQL Analytics Project*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A8E8,100:005C84&height=120&section=footer" width="100%" alt="Footer Banner"/>
-
-</div>
