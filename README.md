@@ -1,5 +1,7 @@
 <div align="center">
 
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:005C84,100:00A8E8&height=200&section=header&text=Student%20Tracker%20System&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Relational%20Database%20%26%20SQL%20Analytics%20Engine%20(student_tracker2)&descAlignY=58&descSize=16" width="100%" alt="Header Banner"/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/MySQL-8.0+-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Badge"/>
